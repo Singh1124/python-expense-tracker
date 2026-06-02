@@ -77,6 +77,7 @@ def menu():
     expenses = load_expenses()
 
     while True:
+        print("Hello! Users -- Welcome To --")
         print("\n==__-- Expense Tracker --__==")
         print("1. Add Expense")
         print("2. View Expense")
